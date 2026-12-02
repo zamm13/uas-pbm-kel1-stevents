@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.135"
+        android:scaleY="0.135"
+        android:translateX="54"
+        android:translateY="54">
+        <group
+            android:translateX="-256"
+            android:translateY="-256">
+            <!-- Calendar rings -->
+            <path
+                android:fillColor="#000000"
+                android:pathData="M203,96 L203,96 A17,17 0 0,1 220,113 L220,165 A17,17 0 0,1 203,182 L203,182 A17,17 0 0,1 186,165 L186,113 A17,17 0 0,1 203,96 Z" />
+            <path
+                android:fillColor="#000000"
+                android:pathData="M309,96 L309,96 A17,17 0 0,1 326,113 L326,165 A17,17 0 0,1 309,182 L309,182 A17,17 0 0,1 292,165 L292,113 A17,17 0 0,1 309,96 Z" />
+            <!-- Calendar body outline -->
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M152,146 L360,146 A44,44 0 0,1 404,190 L404,378 A44,44 0 0,1 360,422 L152,422 A44,44 0 0,1 108,378 L108,190 A44,44 0 0,1 152,146 Z"
+                android:strokeColor="#000000"
+                android:strokeWidth="26" />
+            <!-- Letter S -->
+            <group android:translateY="-10">
+                <path
+                    android:fillColor="#00000000"
+                    android:pathData="M 318 250 C 302 214, 196 208, 196 262 C 196 312, 316 292, 316 350 C 316 398, 206 396, 192 358"
+                    android:strokeColor="#000000"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round"
+                    android:strokeWidth="40" />
+            </group>
+            <!-- Notification badge -->
+            <path
+                android:fillColor="#000000"
+                android:pathData="M404,102 A44,44 0 1,0 404,190 A44,44 0 1,0 404,102 Z" />
+        </group>
+    </group>
+</vector>

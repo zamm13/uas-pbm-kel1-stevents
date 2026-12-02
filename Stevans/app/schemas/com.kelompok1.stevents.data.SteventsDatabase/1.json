@@ -1,0 +1,94 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "c7cb42cced08880a32291fe11ee016b0",
+    "entities": [
+      {
+        "tableName": "agenda",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `judul` TEXT NOT NULL, `kategori` TEXT NOT NULL, `mulai` TEXT NOT NULL, `selesai` TEXT, `lokasi` TEXT NOT NULL, `catatan` TEXT NOT NULL, `pengingatMenit` INTEGER, `ulangMingguan` INTEGER NOT NULL, `ulangSampai` TEXT, `dibuatPada` INTEGER NOT NULL, `diubahPada` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "judul",
+            "columnName": "judul",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kategori",
+            "columnName": "kategori",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "mulai",
+            "columnName": "mulai",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selesai",
+            "columnName": "selesai",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "lokasi",
+            "columnName": "lokasi",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "catatan",
+            "columnName": "catatan",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pengingatMenit",
+            "columnName": "pengingatMenit",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "ulangMingguan",
+            "columnName": "ulangMingguan",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ulangSampai",
+            "columnName": "ulangSampai",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "dibuatPada",
+            "columnName": "dibuatPada",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "diubahPada",
+            "columnName": "diubahPada",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'c7cb42cced08880a32291fe11ee016b0')"
+    ]
+  }
+}
