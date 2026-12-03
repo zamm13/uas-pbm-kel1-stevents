@@ -27,6 +27,9 @@ data class AgendaEntity(
     val diubahPada: Instant = Instant.now()
 )
 
+class Converters {
+    private val dtFormatter = DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm")
+    private val dateFormatter = DateTimeFormatter.ofPattern("yyyy-MM-dd")
 
     @TypeConverter
     fun fromLocalDateTime(value: LocalDateTime?): String? =
