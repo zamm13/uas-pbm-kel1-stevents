@@ -25,6 +25,7 @@ import kotlinx.coroutines.flow.merge
 import kotlinx.coroutines.flow.stateIn
 import java.time.LocalDate
 import java.time.LocalDateTime
+
 data class WeekUiState(
     val weekStart: LocalDate = WeekHelper.getWeekStart(LocalDate.now()),
     val weekEnd: LocalDate = WeekHelper.getWeekEnd(LocalDate.now()),
