@@ -1,9 +1,7 @@
 package com.kelompok1.stevents.domain
-
 import java.time.Duration
 import java.time.LocalDate
 import java.time.LocalDateTime
-
 enum class ValidationError {
     JUDUL_KOSONG,
     JUDUL_TERLALU_PANJANG,
@@ -15,7 +13,6 @@ enum class ValidationError {
     DURASI_MELEBIHI_BATAS,
     DURASI_BERULANG_MELEBIHI_BATAS
 }
-
 data class ValidationResult(
     val judulError: ValidationError? = null,
     val waktuError: ValidationError? = null,
@@ -28,7 +25,6 @@ data class ValidationResult(
         get() = judulError == null && waktuError == null && lokasiError == null &&
                 catatanError == null && ulangSampaiError == null && durasiError == null
 }
-
 object AgendaValidation {
     fun validate(
         judul: String,
@@ -46,7 +42,6 @@ object AgendaValidation {
             trimmedJudul.length > 100 -> ValidationError.JUDUL_TERLALU_PANJANG
             else -> null
         }
-
         val waktuError = if (selesai != null && !selesai.isAfter(mulai)) {
             ValidationError.WAKTU_TIDAK_VALID
         } else null
@@ -67,7 +62,6 @@ object AgendaValidation {
                 ValidationError.ULANG_SAMPAI_INVALID
             else -> null
         }
-
         val durasiError = if (selesai != null) {
             val duration = Duration.between(mulai, selesai)
             when {
@@ -78,7 +72,6 @@ object AgendaValidation {
                 else -> null
             }
         } else null
-
         return ValidationResult(
             judulError = judulError,
             waktuError = waktuError,
