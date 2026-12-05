@@ -1,10 +1,17 @@
 
-# Keystore dan signing credentials
+# File sensitif
 /Keystore/
 **/*.jks
 **/*.keystore
+**/local.properties
+**/secrets.properties
+**/keystore.properties
+**/.env
 
-# Generated APK dan AAB
-**/app/release/
-**/*.apk
-**/*.aab
+# Cache otomatis
+**/.gradle/
+**/.kotlin/
+
+# Cache Android Studio
+**/.idea/caches/
+**/.idea/workspace.xml
