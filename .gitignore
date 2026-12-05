@@ -1,0 +1,10 @@
+
+# Keystore dan signing credentials
+/Keystore/
+**/*.jks
+**/*.keystore
+
+# Generated APK dan AAB
+**/app/release/
+**/*.apk
+**/*.aab
